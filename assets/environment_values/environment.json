@@ -1,0 +1,4 @@
+{
+  "apiBaseUrl": "https://therapyplatform.onrender.com",
+"wsBaseUrl": "wss://therapyplatform.onrender.com"
+}

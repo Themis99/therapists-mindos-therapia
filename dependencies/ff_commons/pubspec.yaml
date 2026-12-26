@@ -1,0 +1,35 @@
+name: ff_commons
+description: FlutterFlow Commons Package
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  therapists_mind_os_therapia:
+    path: ../../
+  collection: 1.19.1
+  equatable: 2.1.0
+  http: 1.6.0
+  mime_type: 1.0.1
+
+dependency_overrides:
+  font_awesome_flutter: 11.0.0
+  http: 1.6.0
+  intl: 0.20.3
+  page_transition: 2.2.2
+  uuid: ^4.0.0
+  webview_flutter: 4.14.1
+  webview_flutter_android: 4.14.1
+  webview_flutter_platform_interface: 2.15.1
+  webview_flutter_wkwebview: 3.27.2
+
+
+flutter:
