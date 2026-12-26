@@ -19,11 +19,18 @@ import '/auth/custom_auth/auth_util.dart';
 import 'package:ff_commons/api_requests/api_interceptor.dart';
 
 class TherapistAuthRefreshInterceptor extends FFApiInterceptor {
-  // For the Patient app, use:
-  // 'https://therapyplatform.onrender.com/api/auth/token/refresh/'
-  static final Uri _refreshUrl = Uri.parse(
-    'https://therapyplatform.onrender.com/api/therapist-auth/token/refresh/',
-  );
+  // For the Patient app, replace '/api/therapist-auth/token/refresh/' with:
+  // '/api/auth/token/refresh/'
+  static Uri get _refreshUrl {
+    final base = FFDevEnvironmentValues()
+        .apiBaseUrl
+        .trim()
+        .replaceAll(RegExp(r'/+$'), '');
+    final resolvedBase =
+        base.isNotEmpty ? base : 'https://therapyplatform.onrender.com';
+    return Uri.parse('$resolvedBase/api/therapist-auth/token/refresh/');
+  }
+
   static Future<bool>? _refreshFuture;
   static String? _refreshTokenInFlight;
   static DateTime? _lastRefreshSucceededAt;

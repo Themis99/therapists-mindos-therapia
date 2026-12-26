@@ -107,459 +107,532 @@ class _TherapeuticApproachWidgetState extends State<TherapeuticApproachWidget> {
           child: Scaffold(
             key: scaffoldKey,
             backgroundColor: Color(0xFFF9FBFB),
-            body: SingleChildScrollView(
-              child: Column(
-                mainAxisSize: MainAxisSize.max,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Row(
-                    mainAxisSize: MainAxisSize.max,
-                    children: [
-                      Text(
-                        FFLocalizations.of(context).getText(
-                          'qb3ytwtm' /* Δημιουργία προφίλ */,
-                        ),
-                        style: FlutterFlowTheme.of(context).bodyMedium.override(
-                              font: GoogleFonts.inter(
-                                fontWeight: FontWeight.w600,
-                                fontStyle: FlutterFlowTheme.of(context)
+            body: Column(
+              mainAxisSize: MainAxisSize.max,
+              children: [
+                Align(
+                  alignment: AlignmentDirectional(0.0, 0.0),
+                  child: Container(
+                    constraints: BoxConstraints(
+                      maxWidth: 850.0,
+                    ),
+                    decoration: BoxDecoration(),
+                    child: SingleChildScrollView(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.max,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Row(
+                            mainAxisSize: MainAxisSize.max,
+                            children: [
+                              Text(
+                                FFLocalizations.of(context).getText(
+                                  'qb3ytwtm' /* Δημιουργία προφίλ */,
+                                ),
+                                style: FlutterFlowTheme.of(context)
                                     .bodyMedium
-                                    .fontStyle,
+                                    .override(
+                                      font: GoogleFonts.inter(
+                                        fontWeight: FontWeight.w600,
+                                        fontStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontStyle,
+                                      ),
+                                      fontSize: 28.0,
+                                      letterSpacing: 0.0,
+                                      fontWeight: FontWeight.w600,
+                                      fontStyle: FlutterFlowTheme.of(context)
+                                          .bodyMedium
+                                          .fontStyle,
+                                    ),
                               ),
-                              fontSize: 28.0,
-                              letterSpacing: 0.0,
-                              fontWeight: FontWeight.w600,
-                              fontStyle: FlutterFlowTheme.of(context)
-                                  .bodyMedium
-                                  .fontStyle,
-                            ),
-                      ),
-                    ]
-                        .addToStart(SizedBox(width: 20.0))
-                        .addToEnd(SizedBox(width: 20.0)),
-                  ),
-                  Row(
-                    mainAxisSize: MainAxisSize.max,
-                    children: [
-                      Expanded(
-                        child: LinearPercentIndicator(
-                          percent: 0.5,
-                          lineHeight: 8.0,
-                          animation: true,
-                          animateFromLastPercent: true,
-                          progressColor: Color(0xFF33A398),
-                          backgroundColor: Color(0xFFE8EEED),
-                          barRadius: Radius.circular(12.0),
-                          padding: EdgeInsets.zero,
-                        ),
-                      ),
-                    ]
-                        .addToStart(SizedBox(width: 20.0))
-                        .addToEnd(SizedBox(width: 20.0)),
-                  ),
-                  Row(
-                    mainAxisSize: MainAxisSize.max,
-                    children: [
-                      Text(
-                        FFLocalizations.of(context).getText(
-                          'sojm8rwv' /* Βήμα 5 από 11 */,
-                        ),
-                        style: FlutterFlowTheme.of(context).bodyMedium.override(
-                              font: GoogleFonts.openSans(
-                                fontWeight: FontWeight.w500,
-                                fontStyle: FlutterFlowTheme.of(context)
+                            ]
+                                .addToStart(SizedBox(width: 20.0))
+                                .addToEnd(SizedBox(width: 20.0)),
+                          ),
+                          Row(
+                            mainAxisSize: MainAxisSize.max,
+                            children: [
+                              Expanded(
+                                child: LinearPercentIndicator(
+                                  percent: 0.5,
+                                  lineHeight: 8.0,
+                                  animation: true,
+                                  animateFromLastPercent: true,
+                                  progressColor: Color(0xFF33A398),
+                                  backgroundColor: Color(0xFFE8EEED),
+                                  barRadius: Radius.circular(12.0),
+                                  padding: EdgeInsets.zero,
+                                ),
+                              ),
+                            ]
+                                .addToStart(SizedBox(width: 20.0))
+                                .addToEnd(SizedBox(width: 20.0)),
+                          ),
+                          Row(
+                            mainAxisSize: MainAxisSize.max,
+                            children: [
+                              Text(
+                                FFLocalizations.of(context).getText(
+                                  'sojm8rwv' /* Βήμα 5 από 11 */,
+                                ),
+                                style: FlutterFlowTheme.of(context)
                                     .bodyMedium
-                                    .fontStyle,
+                                    .override(
+                                      font: GoogleFonts.openSans(
+                                        fontWeight: FontWeight.w500,
+                                        fontStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .fontStyle,
+                                      ),
+                                      color: Color(0xFF33A398),
+                                      fontSize: 16.0,
+                                      letterSpacing: 0.0,
+                                      fontWeight: FontWeight.w500,
+                                      fontStyle: FlutterFlowTheme.of(context)
+                                          .bodyMedium
+                                          .fontStyle,
+                                    ),
                               ),
-                              color: Color(0xFF33A398),
-                              fontSize: 16.0,
-                              letterSpacing: 0.0,
-                              fontWeight: FontWeight.w500,
-                              fontStyle: FlutterFlowTheme.of(context)
-                                  .bodyMedium
-                                  .fontStyle,
-                            ),
-                      ),
-                    ]
-                        .addToStart(SizedBox(width: 20.0))
-                        .addToEnd(SizedBox(width: 20.0)),
-                  ),
-                  Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 20.0),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.max,
-                      children: [
-                        Expanded(
-                          child: Text(
-                            FFLocalizations.of(context).getText(
-                              '6bskg5pp' /* Ποιές θεραπευτικές προσεγγίσει... */,
-                            ),
-                            style: FlutterFlowTheme.of(context)
-                                .bodyMedium
-                                .override(
-                                  font: GoogleFonts.openSans(
-                                    fontWeight: FontWeight.w600,
-                                    fontStyle: FlutterFlowTheme.of(context)
+                            ]
+                                .addToStart(SizedBox(width: 20.0))
+                                .addToEnd(SizedBox(width: 20.0)),
+                          ),
+                          Padding(
+                            padding: EdgeInsetsDirectional.fromSTEB(
+                                0.0, 0.0, 0.0, 20.0),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.max,
+                              children: [
+                                Expanded(
+                                  child: Text(
+                                    FFLocalizations.of(context).getText(
+                                      '6bskg5pp' /* Ποιές θεραπευτικές προσεγγίσει... */,
+                                    ),
+                                    style: FlutterFlowTheme.of(context)
                                         .bodyMedium
-                                        .fontStyle,
+                                        .override(
+                                          font: GoogleFonts.openSans(
+                                            fontWeight: FontWeight.w600,
+                                            fontStyle:
+                                                FlutterFlowTheme.of(context)
+                                                    .bodyMedium
+                                                    .fontStyle,
+                                          ),
+                                          fontSize: 24.0,
+                                          letterSpacing: 0.0,
+                                          fontWeight: FontWeight.w600,
+                                          fontStyle:
+                                              FlutterFlowTheme.of(context)
+                                                  .bodyMedium
+                                                  .fontStyle,
+                                        ),
                                   ),
-                                  fontSize: 24.0,
-                                  letterSpacing: 0.0,
-                                  fontWeight: FontWeight.w600,
-                                  fontStyle: FlutterFlowTheme.of(context)
-                                      .bodyMedium
-                                      .fontStyle,
                                 ),
-                          ),
-                        ),
-                      ]
-                          .addToStart(SizedBox(width: 20.0))
-                          .addToEnd(SizedBox(width: 20.0)),
-                    ),
-                  ),
-                  Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 20.0, 0.0),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.max,
-                      children: [
-                        Flexible(
-                          child: Container(
-                            width: 500.0,
-                            decoration: BoxDecoration(),
-                            child: FlutterFlowChoiceChips(
-                              options: [
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'bmle5du4' /* CBT */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'mm8h9ltu' /* REBT */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  '2pzdusss' /* ACT */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  '7rqkj3zl' /* DBT */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'y8epr0xr' /* EMDR */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'zw0l3igj' /* Ψυχοδυναμική */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'we3n7yao' /* Συστημική */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'bikdlmzc' /* Gestalt */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'hhtoadok' /* Person-Centered */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  '3bo3vbqb' /* Integrative */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  'qubnev09' /* Mindfulness-Based */,
-                                )),
-                                ChipData(FFLocalizations.of(context).getText(
-                                  '62rppmcv' /* Ψυχανάλυση */,
-                                ))
-                              ],
-                              onChanged: (val) => safeSetState(
-                                  () => _model.countryChipsValues = val),
-                              selectedChipStyle: ChipStyle(
-                                backgroundColor: Color(0xFF33A398),
-                                textStyle: FlutterFlowTheme.of(context)
-                                    .bodyMedium
-                                    .override(
-                                      font: GoogleFonts.inter(
-                                        fontWeight: FlutterFlowTheme.of(context)
-                                            .bodyMedium
-                                            .fontWeight,
-                                        fontStyle: FlutterFlowTheme.of(context)
-                                            .bodyMedium
-                                            .fontStyle,
-                                      ),
-                                      color: FlutterFlowTheme.of(context).info,
-                                      fontSize: 16.0,
-                                      letterSpacing: 0.0,
-                                      fontWeight: FlutterFlowTheme.of(context)
-                                          .bodyMedium
-                                          .fontWeight,
-                                      fontStyle: FlutterFlowTheme.of(context)
-                                          .bodyMedium
-                                          .fontStyle,
-                                    ),
-                                iconColor: FlutterFlowTheme.of(context).info,
-                                iconSize: 16.0,
-                                labelPadding: EdgeInsetsDirectional.fromSTEB(
-                                    10.0, 5.0, 10.0, 5.0),
-                                elevation: 0.0,
-                                borderRadius: BorderRadius.circular(24.0),
-                              ),
-                              unselectedChipStyle: ChipStyle(
-                                backgroundColor: FlutterFlowTheme.of(context)
-                                    .secondaryBackground,
-                                textStyle: FlutterFlowTheme.of(context)
-                                    .bodyMedium
-                                    .override(
-                                      font: GoogleFonts.inter(
-                                        fontWeight: FlutterFlowTheme.of(context)
-                                            .bodyMedium
-                                            .fontWeight,
-                                        fontStyle: FlutterFlowTheme.of(context)
-                                            .bodyMedium
-                                            .fontStyle,
-                                      ),
-                                      color: FlutterFlowTheme.of(context)
-                                          .primaryText,
-                                      fontSize: 16.0,
-                                      letterSpacing: 0.0,
-                                      fontWeight: FlutterFlowTheme.of(context)
-                                          .bodyMedium
-                                          .fontWeight,
-                                      fontStyle: FlutterFlowTheme.of(context)
-                                          .bodyMedium
-                                          .fontStyle,
-                                    ),
-                                iconColor: Color(0x00000000),
-                                iconSize: 16.0,
-                                labelPadding: EdgeInsetsDirectional.fromSTEB(
-                                    10.0, 5.0, 10.0, 5.0),
-                                elevation: 0.0,
-                                borderColor: Color(0xFFDCE5E3),
-                                borderWidth: 1.5,
-                                borderRadius: BorderRadius.circular(24.0),
-                              ),
-                              chipSpacing: 10.0,
-                              rowSpacing: 10.0,
-                              multiselect: true,
-                              initialized: _model.countryChipsValues != null,
-                              alignment: WrapAlignment.start,
-                              controller: _model.countryChipsValueController ??=
-                                  FormFieldController<List<String>>(
-                                TherapistProfileAndBioGroup
-                                    .getTherapeuticApproachCall
-                                    .selectedTherapeuticApproach(
-                                  therapeuticApproachGetTherapeuticApproachResponse
-                                      .jsonBody,
-                                ),
-                              ),
-                              wrapped: true,
+                              ]
+                                  .addToStart(SizedBox(width: 20.0))
+                                  .addToEnd(SizedBox(width: 20.0)),
                             ),
                           ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  Row(
-                    mainAxisSize: MainAxisSize.max,
-                    children: [
-                      Flexible(
-                        child: Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(
-                              20.0, 0.0, 20.0, 0.0),
-                          child: Container(
-                            width: 500.0,
-                            decoration: BoxDecoration(),
-                            child: Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
-                                  0.0, 20.0, 0.0, 0.0),
-                              child: Row(
-                                mainAxisSize: MainAxisSize.max,
-                                mainAxisAlignment:
-                                    MainAxisAlignment.spaceBetween,
-                                children: [
-                                  InkWell(
-                                    splashColor: Colors.transparent,
-                                    focusColor: Colors.transparent,
-                                    hoverColor: Colors.transparent,
-                                    highlightColor: Colors.transparent,
-                                    onTap: () async {
-                                      context.pushNamed(
-                                          LicenceNumberWidget.routeName);
-                                    },
-                                    child: Container(
-                                      decoration: BoxDecoration(
-                                        borderRadius:
-                                            BorderRadius.circular(8.0),
-                                      ),
-                                      child: Padding(
-                                        padding: EdgeInsetsDirectional.fromSTEB(
-                                            10.0, 10.0, 10.0, 10.0),
-                                        child: Row(
-                                          mainAxisSize: MainAxisSize.max,
-                                          children: [
-                                            Icon(
-                                              Icons.arrow_back,
+                          Padding(
+                            padding: EdgeInsetsDirectional.fromSTEB(
+                                20.0, 0.0, 20.0, 0.0),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.max,
+                              children: [
+                                Expanded(
+                                  child: Container(
+                                    width: 500.0,
+                                    decoration: BoxDecoration(),
+                                    child: FlutterFlowChoiceChips(
+                                      options: [
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'bmle5du4' /* CBT */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'mm8h9ltu' /* REBT */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          '2pzdusss' /* ACT */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          '7rqkj3zl' /* DBT */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'y8epr0xr' /* EMDR */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'zw0l3igj' /* Ψυχοδυναμική */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'we3n7yao' /* Συστημική */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'bikdlmzc' /* Gestalt */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'hhtoadok' /* Person-Centered */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          '3bo3vbqb' /* Integrative */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          'qubnev09' /* Mindfulness-Based */,
+                                        )),
+                                        ChipData(
+                                            FFLocalizations.of(context).getText(
+                                          '62rppmcv' /* Ψυχανάλυση */,
+                                        ))
+                                      ],
+                                      onChanged: (val) => safeSetState(() =>
+                                          _model.countryChipsValues = val),
+                                      selectedChipStyle: ChipStyle(
+                                        backgroundColor: Color(0xFF33A398),
+                                        textStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .override(
+                                              font: GoogleFonts.inter(
+                                                fontWeight:
+                                                    FlutterFlowTheme.of(context)
+                                                        .bodyMedium
+                                                        .fontWeight,
+                                                fontStyle:
+                                                    FlutterFlowTheme.of(context)
+                                                        .bodyMedium
+                                                        .fontStyle,
+                                              ),
                                               color:
                                                   FlutterFlowTheme.of(context)
-                                                      .primaryText,
-                                              size: 24.0,
-                                            ),
-                                            Text(
-                                              FFLocalizations.of(context)
-                                                  .getText(
-                                                'kszpy5fo' /* Πίσω */,
-                                              ),
-                                              style:
-                                                  FlutterFlowTheme.of(context)
-                                                      .bodyMedium
-                                                      .override(
-                                                        font: GoogleFonts.inter(
-                                                          fontWeight:
-                                                              FontWeight.w500,
-                                                          fontStyle:
-                                                              FlutterFlowTheme.of(
-                                                                      context)
-                                                                  .bodyMedium
-                                                                  .fontStyle,
-                                                        ),
-                                                        fontSize: 16.0,
-                                                        letterSpacing: 0.0,
-                                                        fontWeight:
-                                                            FontWeight.w500,
-                                                        fontStyle:
-                                                            FlutterFlowTheme.of(
-                                                                    context)
-                                                                .bodyMedium
-                                                                .fontStyle,
-                                                      ),
-                                            ),
-                                          ].divide(SizedBox(width: 10.0)),
-                                        ),
-                                      ),
-                                    ),
-                                  ),
-                                  FFButtonWidget(
-                                    onPressed: () async {
-                                      if (_model.countryChipsValues != null &&
-                                          (_model.countryChipsValues)!
-                                              .isNotEmpty) {
-                                        _model.apiResultes8 =
-                                            await TherapistProfileAndBioGroup
-                                                .changeTherapeuticApproachCall
-                                                .call(
-                                          approachesList:
-                                              _model.countryChipsValues,
-                                          jwt: FFAppState().accessToken,
-                                          languageCode:
-                                              FFAppState().languageSelected,
-                                        );
-
-                                        if ((_model.apiResultes8?.succeeded ??
-                                            true)) {
-                                          context.pushNamed(
-                                              TherapyFieldsWidget.routeName);
-                                        } else {
-                                          ScaffoldMessenger.of(context)
-                                              .showSnackBar(
-                                            SnackBar(
-                                              content: Text(
-                                                TherapistProfileAndBioGroup
-                                                    .changeTherapeuticApproachCall
-                                                    .errorMessage(
-                                                      (_model.apiResultes8
-                                                              ?.jsonBody ??
-                                                          ''),
-                                                    )
-                                                    .toString(),
-                                                style: TextStyle(
-                                                  color: FlutterFlowTheme.of(
-                                                          context)
-                                                      .primaryText,
-                                                ),
-                                              ),
-                                              duration:
-                                                  Duration(milliseconds: 4000),
-                                              backgroundColor:
-                                                  FlutterFlowTheme.of(context)
-                                                      .error,
-                                            ),
-                                          );
-                                        }
-                                      } else {
-                                        ScaffoldMessenger.of(context)
-                                            .showSnackBar(
-                                          SnackBar(
-                                            content: Text(
-                                              'Παρακαλούμε επιλέξτε τουλάχιστον μία θεραπευτική προσέγγιση για να συνεχίσετε.',
-                                              style: TextStyle(
-                                                color:
-                                                    FlutterFlowTheme.of(context)
-                                                        .primaryText,
-                                              ),
-                                            ),
-                                            duration:
-                                                Duration(milliseconds: 4000),
-                                            backgroundColor:
-                                                FlutterFlowTheme.of(context)
-                                                    .error,
-                                          ),
-                                        );
-                                      }
-
-                                      safeSetState(() {});
-                                    },
-                                    text: FFLocalizations.of(context).getText(
-                                      'j6twtzh2' /* Επόμενο */,
-                                    ),
-                                    icon: Icon(
-                                      Icons.arrow_forward,
-                                      size: 15.0,
-                                    ),
-                                    options: FFButtonOptions(
-                                      width: 120.0,
-                                      height: 40.0,
-                                      padding: EdgeInsetsDirectional.fromSTEB(
-                                          16.0, 0.0, 16.0, 0.0),
-                                      iconAlignment: IconAlignment.end,
-                                      iconPadding:
-                                          EdgeInsetsDirectional.fromSTEB(
-                                              0.0, 0.0, 0.0, 0.0),
-                                      color: Color(0xFF33A398),
-                                      textStyle: FlutterFlowTheme.of(context)
-                                          .titleSmall
-                                          .override(
-                                            font: GoogleFonts.interTight(
+                                                      .info,
+                                              fontSize: 16.0,
+                                              letterSpacing: 0.0,
                                               fontWeight:
                                                   FlutterFlowTheme.of(context)
-                                                      .titleSmall
+                                                      .bodyMedium
                                                       .fontWeight,
                                               fontStyle:
                                                   FlutterFlowTheme.of(context)
-                                                      .titleSmall
+                                                      .bodyMedium
                                                       .fontStyle,
                                             ),
-                                            color: Colors.white,
-                                            letterSpacing: 0.0,
-                                            fontWeight:
-                                                FlutterFlowTheme.of(context)
-                                                    .titleSmall
-                                                    .fontWeight,
-                                            fontStyle:
-                                                FlutterFlowTheme.of(context)
-                                                    .titleSmall
-                                                    .fontStyle,
-                                          ),
-                                      elevation: 0.0,
-                                      borderRadius: BorderRadius.circular(8.0),
+                                        iconColor:
+                                            FlutterFlowTheme.of(context).info,
+                                        iconSize: 16.0,
+                                        labelPadding:
+                                            EdgeInsetsDirectional.fromSTEB(
+                                                10.0, 5.0, 10.0, 5.0),
+                                        elevation: 0.0,
+                                        borderRadius:
+                                            BorderRadius.circular(24.0),
+                                      ),
+                                      unselectedChipStyle: ChipStyle(
+                                        backgroundColor:
+                                            FlutterFlowTheme.of(context)
+                                                .secondaryBackground,
+                                        textStyle: FlutterFlowTheme.of(context)
+                                            .bodyMedium
+                                            .override(
+                                              font: GoogleFonts.inter(
+                                                fontWeight:
+                                                    FlutterFlowTheme.of(context)
+                                                        .bodyMedium
+                                                        .fontWeight,
+                                                fontStyle:
+                                                    FlutterFlowTheme.of(context)
+                                                        .bodyMedium
+                                                        .fontStyle,
+                                              ),
+                                              color:
+                                                  FlutterFlowTheme.of(context)
+                                                      .primaryText,
+                                              fontSize: 16.0,
+                                              letterSpacing: 0.0,
+                                              fontWeight:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .fontWeight,
+                                              fontStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .fontStyle,
+                                            ),
+                                        iconColor: Color(0x00000000),
+                                        iconSize: 16.0,
+                                        labelPadding:
+                                            EdgeInsetsDirectional.fromSTEB(
+                                                10.0, 5.0, 10.0, 5.0),
+                                        elevation: 0.0,
+                                        borderColor: Color(0xFFDCE5E3),
+                                        borderWidth: 1.5,
+                                        borderRadius:
+                                            BorderRadius.circular(24.0),
+                                      ),
+                                      chipSpacing: 10.0,
+                                      rowSpacing: 10.0,
+                                      multiselect: true,
+                                      initialized:
+                                          _model.countryChipsValues != null,
+                                      alignment: WrapAlignment.start,
+                                      controller:
+                                          _model.countryChipsValueController ??=
+                                              FormFieldController<List<String>>(
+                                        TherapistProfileAndBioGroup
+                                            .getTherapeuticApproachCall
+                                            .selectedTherapeuticApproach(
+                                          therapeuticApproachGetTherapeuticApproachResponse
+                                              .jsonBody,
+                                        ),
+                                      ),
+                                      wrapped: true,
                                     ),
                                   ),
-                                ],
-                              ),
+                                ),
+                              ],
                             ),
                           ),
-                        ),
+                          Row(
+                            mainAxisSize: MainAxisSize.max,
+                            children: [
+                              Expanded(
+                                child: Padding(
+                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                      20.0, 0.0, 20.0, 0.0),
+                                  child: Container(
+                                    decoration: BoxDecoration(),
+                                    child: Padding(
+                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                          0.0, 20.0, 0.0, 0.0),
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.max,
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.spaceBetween,
+                                        children: [
+                                          InkWell(
+                                            splashColor: Colors.transparent,
+                                            focusColor: Colors.transparent,
+                                            hoverColor: Colors.transparent,
+                                            highlightColor: Colors.transparent,
+                                            onTap: () async {
+                                              context.pushNamed(
+                                                  LicenceNumberWidget
+                                                      .routeName);
+                                            },
+                                            child: Container(
+                                              decoration: BoxDecoration(
+                                                borderRadius:
+                                                    BorderRadius.circular(8.0),
+                                              ),
+                                              child: Padding(
+                                                padding: EdgeInsetsDirectional
+                                                    .fromSTEB(
+                                                        10.0, 10.0, 10.0, 10.0),
+                                                child: Row(
+                                                  mainAxisSize:
+                                                      MainAxisSize.max,
+                                                  children: [
+                                                    Icon(
+                                                      Icons.arrow_back,
+                                                      color:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .primaryText,
+                                                      size: 24.0,
+                                                    ),
+                                                    Text(
+                                                      FFLocalizations.of(
+                                                              context)
+                                                          .getText(
+                                                        'kszpy5fo' /* Πίσω */,
+                                                      ),
+                                                      style: FlutterFlowTheme
+                                                              .of(context)
+                                                          .bodyMedium
+                                                          .override(
+                                                            font: GoogleFonts
+                                                                .inter(
+                                                              fontWeight:
+                                                                  FontWeight
+                                                                      .w500,
+                                                              fontStyle:
+                                                                  FlutterFlowTheme.of(
+                                                                          context)
+                                                                      .bodyMedium
+                                                                      .fontStyle,
+                                                            ),
+                                                            fontSize: 16.0,
+                                                            letterSpacing: 0.0,
+                                                            fontWeight:
+                                                                FontWeight.w500,
+                                                            fontStyle:
+                                                                FlutterFlowTheme.of(
+                                                                        context)
+                                                                    .bodyMedium
+                                                                    .fontStyle,
+                                                          ),
+                                                    ),
+                                                  ].divide(
+                                                      SizedBox(width: 10.0)),
+                                                ),
+                                              ),
+                                            ),
+                                          ),
+                                          FFButtonWidget(
+                                            onPressed: () async {
+                                              if (_model.countryChipsValues !=
+                                                      null &&
+                                                  (_model.countryChipsValues)!
+                                                      .isNotEmpty) {
+                                                _model.apiResultes8 =
+                                                    await TherapistProfileAndBioGroup
+                                                        .changeTherapeuticApproachCall
+                                                        .call(
+                                                  approachesList:
+                                                      _model.countryChipsValues,
+                                                  jwt: FFAppState().accessToken,
+                                                  languageCode: FFAppState()
+                                                      .languageSelected,
+                                                );
+
+                                                if ((_model.apiResultes8
+                                                        ?.succeeded ??
+                                                    true)) {
+                                                  context.pushNamed(
+                                                      TherapyFieldsWidget
+                                                          .routeName);
+                                                } else {
+                                                  ScaffoldMessenger.of(context)
+                                                      .showSnackBar(
+                                                    SnackBar(
+                                                      content: Text(
+                                                        TherapistProfileAndBioGroup
+                                                            .changeTherapeuticApproachCall
+                                                            .errorMessage(
+                                                              (_model.apiResultes8
+                                                                      ?.jsonBody ??
+                                                                  ''),
+                                                            )
+                                                            .toString(),
+                                                        style: TextStyle(
+                                                          color: FlutterFlowTheme
+                                                                  .of(context)
+                                                              .primaryText,
+                                                        ),
+                                                      ),
+                                                      duration: Duration(
+                                                          milliseconds: 4000),
+                                                      backgroundColor:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .error,
+                                                    ),
+                                                  );
+                                                }
+                                              } else {
+                                                ScaffoldMessenger.of(context)
+                                                    .showSnackBar(
+                                                  SnackBar(
+                                                    content: Text(
+                                                      'Παρακαλούμε επιλέξτε τουλάχιστον μία θεραπευτική προσέγγιση για να συνεχίσετε.',
+                                                      style: TextStyle(
+                                                        color:
+                                                            FlutterFlowTheme.of(
+                                                                    context)
+                                                                .primaryText,
+                                                      ),
+                                                    ),
+                                                    duration: Duration(
+                                                        milliseconds: 4000),
+                                                    backgroundColor:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .error,
+                                                  ),
+                                                );
+                                              }
+
+                                              safeSetState(() {});
+                                            },
+                                            text: FFLocalizations.of(context)
+                                                .getText(
+                                              'j6twtzh2' /* Επόμενο */,
+                                            ),
+                                            icon: Icon(
+                                              Icons.arrow_forward,
+                                              size: 15.0,
+                                            ),
+                                            options: FFButtonOptions(
+                                              width: 120.0,
+                                              height: 40.0,
+                                              padding: EdgeInsetsDirectional
+                                                  .fromSTEB(
+                                                      16.0, 0.0, 16.0, 0.0),
+                                              iconAlignment: IconAlignment.end,
+                                              iconPadding: EdgeInsetsDirectional
+                                                  .fromSTEB(0.0, 0.0, 0.0, 0.0),
+                                              color: Color(0xFF33A398),
+                                              textStyle: FlutterFlowTheme.of(
+                                                      context)
+                                                  .titleSmall
+                                                  .override(
+                                                    font:
+                                                        GoogleFonts.interTight(
+                                                      fontWeight:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .titleSmall
+                                                              .fontWeight,
+                                                      fontStyle:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .titleSmall
+                                                              .fontStyle,
+                                                    ),
+                                                    color: Colors.white,
+                                                    letterSpacing: 0.0,
+                                                    fontWeight:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .titleSmall
+                                                            .fontWeight,
+                                                    fontStyle:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .titleSmall
+                                                            .fontStyle,
+                                                  ),
+                                              elevation: 0.0,
+                                              borderRadius:
+                                                  BorderRadius.circular(8.0),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ]
+                            .divide(SizedBox(height: 20.0))
+                            .addToStart(SizedBox(height: 20.0))
+                            .addToEnd(SizedBox(height: 20.0)),
                       ),
-                    ],
+                    ),
                   ),
-                ]
-                    .divide(SizedBox(height: 10.0))
-                    .addToStart(SizedBox(height: 100.0)),
-              ),
+                ),
+              ],
             ),
           ),
         );

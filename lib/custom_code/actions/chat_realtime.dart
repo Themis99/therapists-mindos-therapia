@@ -43,16 +43,20 @@ Future chatRealtime(
     throw ArgumentError('Unknown chat operation');
   }
 
-  final url = socketUrl?.trim() ?? '';
+  final rawUrl = socketUrl?.trim() ?? '';
   final token = accessToken?.trim() ?? '';
 
-  if (url.isEmpty || token.isEmpty || onEvent == null) {
+  if (rawUrl.isEmpty || token.isEmpty || onEvent == null) {
     throw ArgumentError(
       'Starting chat requires a socket URL, access token, '
       'and event callback',
     );
   }
 
+  final parsedRaw = Uri.parse(rawUrl);
+  final envWs =
+      FFDevEnvironmentValues().wsBaseUrl.trim().replaceAll(RegExp(r'/+$'), '');
+  final url = envWs.isNotEmpty ? '$envWs${parsedRaw.path}' : rawUrl;
   final uri = Uri.parse(url);
 
   if (!['wss', 'ws'].contains(uri.scheme) ||
